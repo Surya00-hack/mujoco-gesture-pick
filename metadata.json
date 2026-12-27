@@ -1,0 +1,6 @@
+{
+  "name": "MuJoCo Gesture Pick & Place",
+  "description": "Interactive 3D robotic arm pick-and-place simulation with real-time inverse kinematics, rigid-body grasping physics, and webcam hand-gesture teleoperation.",
+  "requestFramePermissions": ["camera"],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
